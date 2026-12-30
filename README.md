@@ -96,8 +96,9 @@ Prompt-only skill files tell an LLM what to check, but models routinely misread 
 
 ---
 
-## Free Companion Browser Tools, Step-by-Step Guide & 85-Page PDF
+## Free Companion Browser Tools, Original Research & 85-Page PDF
 
+- **100-Site Interactive Benchmark (Dec 2026)**: [AI Crawlers & `llms.txt`: A Study of 100 Tech Websites](https://fieldlabskills.com/research/ai-crawler-benchmark/) · [Download CSV dataset](https://fieldlabskills.com/research/ai-crawler-benchmark/data.csv) (powered by `@fieldlab/seo-mcp`)
 - **How to Do GEO & Technical SEO (Step-by-Step Guide)**: [fieldlabskills.com/guides/how-to-do-geo](https://fieldlabskills.com/guides/how-to-do-geo/)
 - **Free 85-Page PDF Manual (No Signup)**: [The Browser SEO & GEO Field Guide](https://fieldlabskills.com/manual/) · [Direct 85-Page PDF](https://fieldlabskills.com/assets/resources/the-browser-seo-field-guide.pdf)
 - **MCP Setup & Protocol Catalog**: [fieldlabskills.com/mcp](https://fieldlabskills.com/mcp/)
