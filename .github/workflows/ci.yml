@@ -18,7 +18,7 @@ jobs:
           node-version: ${{ matrix.node-version }}
       - name: Verify MCP stdio server (tools, prompts, doctor, llms.txt)
         run: |
-          node - <<'EOF'
+          node --input-type=module - <<'EOF'
           import { spawn } from "node:child_process";
 
           const proc = spawn(process.execPath, ["dist/mcp-server.mjs"], {
@@ -78,7 +78,7 @@ jobs:
             const llms = await rpc(5, "tools/call", {
               name: "validate_llms_txt",
               arguments: {
-                rawText: "# Example\n> Summary.\n## Docs\n- [Guide](https://example.com/guide): Quick guide.\n",
+                content: "# Example\n> Summary.\n## Docs\n- [Guide](https://example.com/guide): Quick guide.\n",
               },
             });
             if (llms.result?.isError) throw new Error("validate_llms_txt returned isError");
