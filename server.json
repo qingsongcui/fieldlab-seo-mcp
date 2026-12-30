@@ -1,0 +1,47 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.qingsongcui/fieldlab-seo-mcp",
+  "title": "Field Lab SEO & AI Search (GEO) MCP",
+  "description": "Deterministic technical SEO and AI search (GEO) MCP server: 6 free local tools plus optional Pro.",
+  "version": "0.2.2",
+  "websiteUrl": "https://fieldlabskills.com/mcp/",
+  "icons": [
+    {
+      "src": "https://fieldlabskills.com/assets/icon.png",
+      "mimeType": "image/png",
+      "sizes": [
+        "192x192"
+      ]
+    }
+  ],
+  "repository": {
+    "url": "https://github.com/qingsongcui/fieldlab-seo-mcp",
+    "source": "github"
+  },
+  "packages": [
+    {
+      "registryType": "npm",
+      "registryBaseUrl": "https://registry.npmjs.org",
+      "identifier": "@fieldlab/seo-mcp",
+      "version": "0.2.2",
+      "runtimeHint": "npx",
+      "transport": {
+        "type": "stdio"
+      },
+      "environmentVariables": [
+        {
+          "name": "FIELDLAB_API_KEY",
+          "description": "Optional Field Lab Pro API key ($9/month at https://fieldlabskills.com/pricing/). Omit to run all 6 free local tools with zero API key.",
+          "isRequired": false,
+          "isSecret": true
+        },
+        {
+          "name": "FIELDLAB_HISTORY_DIR",
+          "description": "Optional private absolute directory (mode 0700) to store AES-256-GCM encrypted Pro release baselines for 35 days across MCP restarts.",
+          "isRequired": false,
+          "format": "filepath"
+        }
+      ]
+    }
+  ]
+}

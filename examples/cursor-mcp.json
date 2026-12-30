@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "fieldlab-seo": {
+      "command": "npx",
+      "args": ["-y", "@fieldlab/seo-mcp"]
+    }
+  }
+}

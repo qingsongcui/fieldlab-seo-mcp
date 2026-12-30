@@ -1,0 +1,3 @@
+[mcp_servers.fieldlab_seo]
+command = "npx"
+args = ["-y", "@fieldlab/seo-mcp"]
