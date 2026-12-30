@@ -8,6 +8,7 @@
 Deterministic **Technical SEO & AI Search (GEO) MCP server** for **Claude Code, Cursor, Codex**, Windsurf, and any Model Context Protocol (MCP) client.
 
 - **6 Free local tools ($0 forever, MIT, zero API key, zero upload)**: RFC 9309 per-path `robots.txt` audit across 15 classic search, AI search, and AI training crawlers (`OAI-SearchBot`, `ChatGPT-User`, `GPTBot`, `Claude-SearchBot`, `Claude-User`, `ClaudeBot`, `PerplexityBot`, `Perplexity-User`, `Google-Extended`, etc.), pre-release `robots.txt` diff, `/llms.txt` validator, single-page technical SEO & JSON-LD audit, capability routing, and diagnostics.
+- **Free 85-page SEO & GEO PDF Manual ($0, no email required)**: Download [The Browser SEO Field Guide (85-page PDF)](https://fieldlabskills.com/assets/resources/the-browser-seo-field-guide.pdf) ([manual overview](https://fieldlabskills.com/manual/)) or follow the [How to Do GEO & Technical SEO step-by-step guide](https://fieldlabskills.com/guides/how-to-do-geo/).
 - **1 Shared protocol reader**: `get_skill_protocol` serves 2 full Free English execution protocols locally and 18 Pro protocols via authenticated API.
 - **4 Optional Pro tool suites ($9/month at [fieldlabskills.com/pricing](https://fieldlabskills.com/pricing/))**: 17 actions for up to 50-page batch audits, FATAL→REVENUE commercial roasts, ecommerce price/stock & hreflang reciprocity checks, fail-closed release readbacks, 6-stage AI search evidence ledgers, grounded git-apply fix packs with a 20-check anti-slop gate, Proof KB fact sync, SERP URL-overlap clustering, Reddit 4-gate scoring, and A/B MDE sizing.
 - **6 Built-in MCP prompts**: 1 Free (`pre-release-check`) + 5 Pro (`full-site-seo-roast`, `geo-visibility-sprint`, `grounded-content-upgrade`, `migration-and-recovery`, `honest-backlink-data-study`).
@@ -95,11 +96,12 @@ Prompt-only skill files tell an LLM what to check, but models routinely misread 
 
 ---
 
-## Free Companion Browser Tools & Guides
+## Free Companion Browser Tools, Step-by-Step Guide & 85-Page PDF
 
+- **How to Do GEO & Technical SEO (Step-by-Step Guide)**: [fieldlabskills.com/guides/how-to-do-geo](https://fieldlabskills.com/guides/how-to-do-geo/)
+- **Free 85-Page PDF Manual (No Signup)**: [The Browser SEO & GEO Field Guide](https://fieldlabskills.com/manual/) · [Direct 85-Page PDF](https://fieldlabskills.com/assets/resources/the-browser-seo-field-guide.pdf)
 - **MCP Setup & Protocol Catalog**: [fieldlabskills.com/mcp](https://fieldlabskills.com/mcp/)
 - **Free Browser Tools**: [AI Crawler Checker](https://fieldlabskills.com/tools/ai-crawler-checker/) · [llms.txt Checker & Validator](https://fieldlabskills.com/tools/llms-txt-validator/) · [robots.txt Release Diff](https://fieldlabskills.com/tools/robots-diff/)
-- **Free 85-Page PDF Manual**: [The Browser SEO & GEO Field Guide](https://fieldlabskills.com/manual/)
 - **AI Search Checklist Repo**: [qingsongcui/ai-search-visibility-checklist](https://github.com/qingsongcui/ai-search-visibility-checklist)
 - **Pricing**: Free Local MCP ($0, MIT) · [Field Lab Pro ($9/month, 30-day refund)](https://fieldlabskills.com/pricing/)
 
