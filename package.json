@@ -1,0 +1,50 @@
+{
+  "name": "@fieldlab/seo-mcp",
+  "version": "0.2.2",
+  "mcpName": "io.github.qingsongcui/fieldlab-seo-mcp",
+  "description": "Deterministic Technical SEO & AI Search (GEO) MCP server for Claude Code, Cursor & Codex: 6 free local tools, 1 shared protocol reader, and 4 optional Pro tool suites.",
+  "type": "module",
+  "license": "MIT",
+  "homepage": "https://fieldlabskills.com/mcp/",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/qingsongcui/fieldlab-seo-mcp.git"
+  },
+  "bugs": {
+    "url": "https://github.com/qingsongcui/fieldlab-seo-mcp/issues"
+  },
+  "keywords": [
+    "mcp",
+    "mcp-server",
+    "model-context-protocol",
+    "seo",
+    "seo-mcp",
+    "technical-seo",
+    "seo-audit",
+    "geo",
+    "aeo",
+    "ai-search",
+    "ai-crawler",
+    "robots-txt",
+    "llms-txt",
+    "claude-code",
+    "cursor",
+    "codex"
+  ],
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "bin": {
+    "fieldlab-seo-mcp": "dist/mcp-server.mjs"
+  },
+  "files": [
+    "dist/mcp-server.mjs",
+    "README.md",
+    "LICENSE",
+    "THIRD_PARTY_LICENSES.txt"
+  ],
+  "publishConfig": {
+    "access": "public"
+  },
+  "dependencies": {}
+}
