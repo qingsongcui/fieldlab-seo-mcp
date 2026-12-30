@@ -3,6 +3,7 @@
 [![npm version](https://img.shields.io/npm/v/@fieldlab/seo-mcp)](https://www.npmjs.com/package/@fieldlab/seo-mcp)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 [![Node >= 20](https://img.shields.io/badge/node-%3E%3D20-brightgreen)](https://nodejs.org/)
+[![Glama MCP Server](https://glama.ai/mcp/servers/qingsongcui/fieldlab-seo-mcp/badges/card.svg)](https://glama.ai/mcp/servers/qingsongcui/fieldlab-seo-mcp)
 
 Deterministic **Technical SEO & AI Search (GEO) MCP server** for **Claude Code, Cursor, Codex**, Windsurf, and any Model Context Protocol (MCP) client.
 
@@ -103,6 +104,13 @@ Prompt-only skill files tell an LLM what to check, but models routinely misread 
 - **Pricing**: Free Local MCP ($0, MIT) · [Field Lab Pro ($9/month, 30-day refund)](https://fieldlabskills.com/pricing/)
 
 ---
+
+## Try & Inspect on Glama
+
+You can inspect `@fieldlab/seo-mcp` on the [Glama MCP Server Directory](https://glama.ai/mcp/servers/qingsongcui/fieldlab-seo-mcp) before installing:
+
+- Browse all 11 tools, parameters, and quality checks on [glama.ai/mcp/servers/qingsongcui/fieldlab-seo-mcp](https://glama.ai/mcp/servers/qingsongcui/fieldlab-seo-mcp)
+- Test the server online using [Glama MCP Inspector](https://glama.ai/mcp/inspector)
 
 ## License
 
