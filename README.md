@@ -108,6 +108,7 @@ Prompt-only skill files tell an LLM what to check, but models routinely misread 
 - **Free Browser Tools**: [AI Crawler Checker](https://fieldlabskills.com/tools/ai-crawler-checker/) · [llms.txt Checker & Validator](https://fieldlabskills.com/tools/llms-txt-validator/) · [robots.txt Release Diff](https://fieldlabskills.com/tools/robots-diff/)
 - **AI Search Checklist Repo**: [qingsongcui/ai-search-visibility-checklist](https://github.com/qingsongcui/ai-search-visibility-checklist)
 - **Pricing**: Free Local MCP ($0, MIT) · [Field Lab Pro ($9/month, 30-day refund)](https://fieldlabskills.com/pricing/)
+- **Partner Program**: SEO educators, tool directories, and newsletter authors earn **30% lifetime recurring commission** (180-day attribution) — [join the Field Lab Partner Program](https://affiliates.creem.io/join/fieldlab)
 
 ---
 
