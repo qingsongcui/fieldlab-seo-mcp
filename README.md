@@ -4,6 +4,8 @@
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 [![Node >= 20](https://img.shields.io/badge/node-%3E%3D20-brightgreen)](https://nodejs.org/)
 [![Glama MCP Server](https://glama.ai/mcp/servers/qingsongcui/fieldlab-seo-mcp/badges/card.svg)](https://glama.ai/mcp/servers/qingsongcui/fieldlab-seo-mcp)
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-qingsongcui-fieldlab-seo-mcp-ad12c259/badge.svg)](https://www.tensorblock.co/mcp/servers/github-qingsongcui-fieldlab-seo-mcp-ad12c259)
+
 
 Deterministic **Technical SEO & AI Search (GEO) MCP server** for **Claude Code, Cursor, Codex**, Windsurf, and any Model Context Protocol (MCP) client.
 
